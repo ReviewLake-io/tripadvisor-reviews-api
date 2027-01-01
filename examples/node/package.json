@@ -1,0 +1,9 @@
+{
+  "name": "tripadvisor-reviews-api-examples",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20.19" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "express": "^5.1.0", "reviewlake": "^0.1.4" }
+}
